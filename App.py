@@ -13,3 +13,4 @@ st.dataframe(df)
 st.write("Rows:", len(df))
 st.write("Chart:")
 st.bar_chart(df[["Age"]])
+import matplotlib.pyplot as plt
