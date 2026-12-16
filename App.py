@@ -11,3 +11,5 @@ st.write("Chart: Age")
 st.bar_chart(df[["Age"]])
 st.write("Chart: Gender")
 st.bar_chart(df["Gender"].value_counts())
+
+st.download_button("Download Cleaned Data", df.to_csv(index=False), "cleaned_data.csv", "text/csv")
