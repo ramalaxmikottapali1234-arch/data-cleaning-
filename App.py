@@ -1,6 +1,9 @@
 import streamlit as st
 import pandas as pd
-
+st.write("Pie Chart: Gender")
+fig, ax = plt.subplots()
+ax.pie(df["Gender"].value_counts(), labels=df["Gender"].unique(), autopct='%1.1f%%')
+st.pyplot(fig)
 st.title("Data Cleaning Project")
 st.write("Messy Dataset - Clean Chesam!")
 
