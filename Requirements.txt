@@ -2,3 +2,6 @@ duckdb
 pandas
 pandera
 pyarrow
+streamlit
+pandas
+matplotlib
